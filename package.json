@@ -1,0 +1,14 @@
+{
+  "name": "govcon360-docs",
+  "private": true,
+  "scripts": {"start": "docusaurus start", "build": "docusaurus build", "serve": "docusaurus serve", "clear": "docusaurus clear"},
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "@docusaurus/theme-mermaid": "3.10.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "browserslist": [">0.5%", "not dead"],
+  "engines": {"node": ">=20.0"}
+}
